@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_paper_data",
+  "source_file": "PaperData.sas",
+  "source_blob_sha": "fc22098459025e44b256976b5853e0f1bbf90c27",
+  "source_commit": "a615d0778c0a4c7066692ba006391195b0803cf9",
+  "notes": "Data step and PROC PRINT of the helicopter design points; unmodified."
+}

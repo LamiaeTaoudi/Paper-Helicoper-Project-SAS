@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-11-30T08:00:00Z",
+  "_captured_run_id": "r_82a1521b665b47999f32c2a31221696c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.PAPER has 30 observations and 6 variables.",
+    "NOTE: There were 30 observations read from the data set WORK.PAPER.",
+    "NOTE: The data set WORK.CDP has 16 observations and 6 variables.",
+    "NOTE: The data set WORK.C1 has 6 observations and 6 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
