@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_box_paper",
+  "source_file": "BoxPaper.sas",
+  "source_blob_sha": "0d8416233aae55a4eb8a5a73e656831f5cdf1f74",
+  "source_commit": "a615d0778c0a4c7066692ba006391195b0803cf9",
+  "notes": "Box-style 2^4 + axial runs of paper helicopter flight times; RSREG/GLM; script unmodified, inline data."
+}

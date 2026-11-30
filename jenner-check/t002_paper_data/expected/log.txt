@@ -1,0 +1,21 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          DATA PAPER;
+5          INPUT REP WA WR BW BL FT STDFT;
+6          CARDS;
+37         RUN;
+NOTE: DATA WORK.PAPER
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: The data set WORK.PAPER has 30 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+38         PROC PRINT;
+39         RUN;
+NOTE: PROC PRINT data=WORK.PAPER
+
+NOTE: PROC PRINT completed: 30 observations printed, 7 variables

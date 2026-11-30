@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_helicopter",
+  "source_file": "PaperHelicopter.sas",
+  "source_blob_sha": "4f6e10ef5e1fcdd78b7379bffa29d592f6651726",
+  "source_commit": "a615d0778c0a4c7066692ba006391195b0803cf9",
+  "notes": "Full RSREG/GLM analysis of flight time and its std dev; only the ODS PDF output path was made relative."
+}
